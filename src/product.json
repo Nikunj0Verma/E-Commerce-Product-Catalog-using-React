@@ -1,0 +1,50 @@
+[
+    {
+        "image":"./image/img1.png",
+        "name":"Wireless Bluetooth Headphones",
+        "description":"High-quality wireless headphones with noise cancellation.",
+        "category":"Electronics",
+        "price":99.99,
+        "id":1
+    },
+    {
+        "image":"./image/img2.png",
+        "name":"Smart Watch",
+        "description":"Track your fitness and stay connected with this smart watch.",
+        "category":"Electronics",
+        "price":199.99,
+        "id":2
+    },
+    {
+        "image":"./image/img3.png",
+        "name":"Running Shoes",
+        "description":"Comfortable running shoes with excellent cushioning.",
+        "category":"Fashion",
+        "price":79.99,
+        "id":3
+    },
+    {
+        "image":"./image/img4.png",
+        "name":"Backpack",
+        "description":"Durable backpack with multiple compartments.",
+        "category":"Accessories",
+        "price":49.99,
+        "id":4
+    },
+    {
+        "image":"./image/img5.png",
+        "name":"Coffee Maker",
+        "description":"Automatic coffee maker for your perfect morning brew.",
+        "category":"Home",
+        "price":129.99,
+        "id":5
+    },
+    {
+        "image":"./image/img6.png",
+        "name":"Wireless Keyboard",
+        "description":"Sleek wireless keyboard with long battery life.",
+        "category":"Electronics",
+        "price":59.99,
+        "id":6
+    }
+]
